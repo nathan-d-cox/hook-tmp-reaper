@@ -1,0 +1,8 @@
+# nathan-d-cox/hook-tmp-reaper
+.env
+data/
+.env.*.local
+.direnv/
+.idea/
+coverage/
+*.bak
