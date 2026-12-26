@@ -1,0 +1,1 @@
+Runs inside git hooks using environment variables to prune stale files from a temp directory in constant memory, reporting errors via stderr and exit code.
